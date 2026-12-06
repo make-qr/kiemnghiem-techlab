@@ -440,6 +440,9 @@ def main() -> None:
         image_paths.extend([hero, inline])
     verify_unique(image_paths)
     print(f"images unique_ok count={len(image_paths)}")
+    today_iso = date.today().isoformat()
+    DATA["articles"] = [a for a in DATA["articles"] if a.get("date", today_iso) <= today_iso]
+    print(f"due {len(DATA['articles'])} today {today_iso}")
 
     for old in OUT.glob("*.html"):
         old.unlink()

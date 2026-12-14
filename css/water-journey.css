@@ -1,0 +1,95 @@
+.water-chooser {
+    padding: clamp(1.75rem, 4vw, 3.5rem) 0;
+    background: #edf6fa;
+    border-bottom: 1px solid #c9e0e9;
+    color: #102d40;
+}
+
+.water-chooser h2 {
+    margin: 0 0 1rem;
+    text-align: left;
+    font-size: clamp(1.35rem, 3vw, 2rem);
+}
+
+.water-options {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .75rem;
+}
+
+.water-options a {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: .2rem;
+    min-height: 88px;
+    padding: .85rem 1rem;
+    border: 1px solid #b8d3df;
+    border-left: 4px solid #087797;
+    border-radius: 6px;
+    background: #fff;
+    color: #12374d;
+    text-decoration: none;
+    line-height: 1.45;
+}
+
+.water-options a:hover {
+    background: #dff0f6;
+    text-decoration: underline;
+}
+
+.water-options span {
+    color: #385666;
+    font-size: .9rem;
+}
+
+.home .hero a:focus-visible,
+.water-chooser a:focus-visible,
+.water-service a:focus-visible {
+    outline: 3px solid #087797;
+    outline-offset: 4px;
+}
+
+.home .hero a:focus-visible,
+.water-service .service-hero a:focus-visible {
+    outline-color: #fff;
+}
+
+.water-service #chon-loai-nuoc,
+.water-service .qcvn-block,
+.water-service #bao-gia {
+    scroll-margin-top: 7rem;
+}
+
+.water-service .qcvn-jump a,
+.water-service .qcvn-block-cta {
+    min-height: 44px;
+}
+
+.water-service .qcvn-block-cta {
+    display: inline-flex;
+    align-items: center;
+}
+
+@media (max-width: 680px) {
+    .water-options {
+        grid-template-columns: 1fr;
+    }
+
+    .water-options a {
+        min-height: 64px;
+    }
+
+    body.home .hero .container {
+        text-align: left;
+    }
+
+    body.home .hero h1 {
+        font-size: clamp(1.8rem, 7vw, 2.1rem);
+        line-height: 1.12;
+    }
+
+    body.home .hero-cta-group {
+        margin-inline: 0;
+    }
+}
